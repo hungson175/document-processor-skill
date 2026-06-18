@@ -1,0 +1,10 @@
+.env
+.env.*
+*.key
+*.pem
+data/
+outputs/
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/

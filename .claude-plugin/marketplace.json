@@ -1,0 +1,35 @@
+{
+  "name": "document-processor-skill",
+  "owner": {
+    "name": "hungson175"
+  },
+  "plugins": [
+    {
+      "name": "document-processor",
+      "source": "./",
+      "description": "Ingest business documents (.pptx, .pdf, .xlsx, .docx) into FAITHFUL markdown for RAG/review — VLM-first (Vision-Language Model), not OCR. Extracts charts (to JSON), tables (to HTML), and verbatim text, and self-checks fidelity with an independent judge model. Validated 10/10 on real documents.",
+      "version": "0.1.0",
+      "author": {
+        "name": "hungson175"
+      },
+      "repository": "https://github.com/hungson175/document-processor-skill",
+      "license": "MIT",
+      "keywords": [
+        "document",
+        "pptx",
+        "pdf",
+        "xlsx",
+        "docx",
+        "markdown",
+        "rag",
+        "vlm",
+        "vision-language-model",
+        "qwen3-vl",
+        "ingestion"
+      ],
+      "skills": [
+        "./skills/"
+      ]
+    }
+  ]
+}
